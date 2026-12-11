@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barre de navigation</title>
+    <link rel="stylesheet" href="accueil.css">
+    <!-- J'utilise Google Fonts pour une police similaire -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-title-container">
+        <!-- Dans le futur je dois remplacer le div.logo-placeholder par une vraie image <img> si vous l'avez -->
+        <div class="logo-placeholder">
+            CSN
+        </div>
+        <h1 class="site-title">Site de chadrack Nsimba Nzuzi</h1>
+    </div>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#" class="active">Accueil</a></li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Projets & Réalisations</a></li>
+            <li><a href="#">Compétences</a></li>
+            <li><a href="#">Mon Parcours</a></li>
+            <li><a href="#">Prestations & Collaboration</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero-section">
+        <div class="hero-content">
+            <h1>Bienvenue sur le<br>portfolio de<br>Chadrack Nsimba<br>Nzuzi</h1>
+            
+            <p>Étudiant en BUT Génie Électrique et Informatique Industrielle (GEII), 
+            parcours Électronique et Systèmes Embarqués (ESE). Découvrez mes 
+            réalisations techniques, mes compétences et ma passion pour 
+            l'innovation technologique.</p>
+            
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+                <a href="#parcours" class="btn btn-outline">Mon parcours</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise-section">
+    <div class="container">
+        <h2 class="section-title">Domaines d'expertise</h2>
+        <p class="section-description">
+            À travers ma formation académique et mes réalisations personnelles, je développe des compétences ciblées dans le domaine de l'électronique de pointe et de l'ingénierie informatique industrielle.
+        </p>
+
+        <div class="expertise-grid">
+            <!-- Carte 1 -->
+            <div class="expertise-card">
+                <!-- Remplacer le src par le chemin de la vraie image -->
+                <img src="images/carte_electronique.webp" alt="Carte électronique">
+                <h3 class="card-title">Systèmes embarqués</h3>
+                <p class="card-text">Conception, programmation sur microcontrôleurs et intégration matérielle au cœur des technologies connectées.</p>
+                <a href="#" class="btn">En savoir plus</a>
+            </div>
+
+            <!-- Carte 2 -->
+            <div class="expertise-card">
+                <img src="images/Electrique_appliquee.webp" alt="Soudure sur carte mère">
+                <h3 class="card-title">Électronique appliquée</h3>
+                <p class="card-text">Schématique, routage de circuits imprimés, tests en laboratoire et prototypage de modules électroniques fiables.</p>
+                <a href="#" class="btn">En savoir plus</a>
+            </div>
+
+            <!-- Carte 3 -->
+            <div class="expertise-card">
+                <img src="images/information_industrielle.webp" alt="Machine industrielle">
+                <h3 class="card-title">Informatique industrielle</h3>
+                <p class="card-text">Automatisation, protocoles de communication industrielle et pilotage logiciel de dispositifs de mesure.</p>
+                <a href="#" class="btn">En savoir plus</a>
+            </div>
+
+            <!-- Carte 4 -->
+            <div class="expertise-card">
+                <img src="images/projetet_et_innovations.webp" alt="Réunion de projet">
+                <h3 class="card-title">Projets & innovations</h3>
+                <p class="card-text">Gestion de projet technique, veille technologique et développement de solutions concrètes pour l'industrie.</p>
+                <a href="#" class="btn">Voir les projets</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about-section">
+    <div class="about-image">
+        <!-- L'image de la main sur le circuit imprimé bleu est définie en arrière-plan via CSS -->
+    </div>
+    <div class="about-content">
+        <h2>Une passion pour la<br>technologie et l'ingénierie</h2>
+        <p>
+            Passionné par l'électronique et le génie industriel, j'ai conçu cet espace personnel pour documenter mon apprentissage, illustrer mes travaux pratiques et partager ma vision des systèmes intelligents. Mon objectif est de mettre mes compétences au service de projets ambitieux et novateurs.
+        </p>
+        <a href="#apropos" class="btn-about">À propos de moi</a>
+    </div>
+</section>
+
+<section class="theory-practice-section">
+    <div class="container">
+        <h2 class="section-title">De la théorie à la réalisation pratique</h2>
+        <p class="section-description">
+            Chaque projet présenté illustre une étape franchie dans la maîtrise des outils de simulation, de programmation et de fabrication électronique. Découvrez comment mes compétences techniques prennent vie.
+        </p>
+        
+        <div class="image-container">
+            <!-- Remplacez le src par le chemin de la vraie image de l'écran avec le code -->
+            <img src="images/thorie.webp" alt="Installation de programmation et d'électronique">
+        </div>
+    </div>
+</section>
+
+<section class="qualities-section">
+    <div class="qualities-container">
+        
+        <!-- Carte 1 -->
+        <div class="quality-card">
+            <div class="icon-container">
+                <!-- Icône de guillemets (SVG intégré) -->
+                <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/>
+                </svg>
+            </div>
+            <p class="quality-text">
+                "Une grande curiosité technique et une rigueur remarquable dans l'analyse des systèmes embarqués."
+            </p>
+            <p class="quality-title">Esprit d'analyse & rigueur</p>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="quality-card">
+            <div class="icon-container">
+                <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/>
+                </svg>
+            </div>
+            <p class="quality-text">
+                "Capacité à concrétiser des projets complexes et à s'adapter rapidement aux nouveaux environnements techniques."
+            </p>
+            <p class="quality-title">Polyvalence & adaptabilité</p>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="quality-card">
+            <div class="icon-container">
+                <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"/>
+                </svg>
+            </div>
+            <p class="quality-text">
+                "Un véritable sens de l'innovation et une motivation constante pour résoudre les défis technologiques."
+            </p>
+            <p class="quality-title">Engagement & innovation</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="cta-container">
+        <h2 class="cta-title">Envie de collaborer sur un<br>projet technique ?</h2>
+        <p class="cta-text">
+            Je suis à la recherche permanente de nouvelles opportunités de collaboration, de stages et d'échanges professionnels dans le domaine du génie électrique et des systèmes embarqués en Île-de-France.
+        </p>
+        <a href="#" class="btn-cta">Découvrir les collaborations</a>
+    </div>
+</section>
+
+<section class="contact-section">
+    <div class="contact-container">
+        
+        <!-- Colonne Gauche : Formulaire -->
+        <div class="contact-form-wrapper">
+            <h2 class="contact-title">Me contacter</h2>
+            
+            <!-- Remplacez le # par votre lien Formspree pour que le formulaire fonctionne -->
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom *</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Adresse e-mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Envoyer le formulaire</button>
+            </form>
+        </div>
+
+        <!-- Colonne Droite : Carte et Localisation -->
+        <div class="contact-info-wrapper">
+            <!-- Intégration de la carte (OpenStreetMap centrée sur l'Est parisien comme sur l'image) -->
+            <div class="map-container">
+                <iframe 
+                    width="100%" 
+                    height="250" 
+                    frameborder="0" 
+                    scrolling="no" 
+                    marginheight="0" 
+                    marginwidth="0" 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=2.45%2C48.75%2C2.75%2C48.90&amp;layer=mapnik&amp;marker=48.83%2C2.60" 
+                    style="border: 1px solid #e2e8f0; border-radius: 4px;">
+                </iframe>
+            </div>
+            
+            <h3 class="location-title">Localisation</h3>
+            <p class="location-text">
+                Chadrack Nsimba Nzuzi<br>
+                Île-de-France, France
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

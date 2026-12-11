@@ -1,0 +1,720 @@
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Fond blanc */
+}
+
+/* Style de l'en-tête (Logo + Titre et Navigation) */
+.header {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 60px; /* Ajustez l'espacement selon vos besoins */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Conteneur pour le logo et le titre */
+.logo-title-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* Espace réservé pour le logo (à remplacer par une image réelle) */
+.logo-placeholder {
+    width: 60px;
+    height: 70px;
+    background-color: transparent;
+    border: 2px solid #1a3c5a; /* Bleu très foncé pour la bordure du bouclier */
+    border-radius: 5px 5px 30px 30px; /* Forme approximative d'un bouclier */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1a3c5a;
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 20px;
+    /* Vous pouvez ajouter les détails internes en CSS ou utiliser une vraie image */
+}
+
+/* Style du titre principal */
+.site-title {
+    color: #4eb0c9; /* Bleu clair */
+    font-size: 36px;
+    font-weight: 300;
+}
+
+/* Style de la barre de navigation */
+.navbar {
+    display: flex;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Espacement entre les liens */
+}
+
+.nav-links li {
+    display: inline-block;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #777777; /* Gris pour les liens inactifs */
+    font-size: 16px;
+    font-weight: 400;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Style du lien actif (Accueil) */
+.nav-links a.active {
+    background-color: #4eb0c9; /* Fond bleu clair */
+    color: white; /* Texte blanc */
+}
+
+/* Optionnel : effet au survol */
+.nav-links a:hover:not(.active) {
+    color: #4eb0c9;
+}
+
+/* Style de la section principale (Hero) */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    
+    /* 
+       Dégradé sombre vers transparent de gauche à droite 
+       + Image de fond (remplacez 'votre-image.jpg' par le chemin de votre vraie image)
+    */
+    background: linear-gradient(
+        to right, 
+        rgba(26, 32, 44, 0.95) 0%, 
+        rgba(26, 32, 44, 0.8) 40%, 
+        rgba(26, 32, 44, 0.2) 100%
+    ), url('images/hero_section.webp') no-repeat center center;
+    background-size: cover;
+    color: #ffffff;
+}
+
+/* Conteneur du texte */
+.hero-content {
+    max-width: 650px;
+    z-index: 1; /* S'assure que le texte est au-dessus du fond */
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.hero-content p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    color: #e2e8f0; /* Gris très clair pour adoucir le contraste */
+    max-width: 550px;
+}
+
+/* Conteneur des boutons (disposés verticalement) */
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start; /* Aligne les boutons à gauche */
+}
+
+/* Styles de base des boutons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Bouton plein (Bleu/Cyan) */
+.btn-primary {
+    background-color: #55b5c9; /* Couleur bleu clair/cyan */
+    color: #ffffff;
+    border: 1px solid #55b5c9;
+}
+
+.btn-primary:hover {
+    background-color: #4595a6;
+    border-color: #4595a6;
+}
+
+/* Bouton contour */
+.btn-outline {
+    background-color: transparent;
+    color: #55b5c9;
+    border: 1px solid #55b5c9;
+}
+
+.btn-outline:hover {
+    background-color: rgba(85, 181, 201, 0.1);
+}
+
+/* Responsivité pour les petits écrans */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-section {
+        /* Assombrit un peu plus le fond sur mobile pour que le texte reste lisible partout */
+        background: linear-gradient(
+            rgba(26, 32, 44, 0.85), 
+            rgba(26, 32, 44, 0.85)
+        ), url('votre-image.jpg') no-repeat center center;
+        background-size: cover;
+    }
+}
+
+/* Style de la section Expertise */
+.expertise-section {
+    padding: 60px 8%;
+    background-color: #ffffff;
+}
+
+.expertise-section .container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* En-tête de la section */
+.section-title {
+    color: #4eb0c9; /* Cyan correspondant à la charte */
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 50px;
+    max-width: 800px;
+}
+
+/* Grille de 4 colonnes */
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Style de chaque carte */
+.expertise-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.expertise-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+.card-title {
+    color: #4eb0c9;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    color: #666666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Permet d'aligner les boutons en bas si les textes ont des tailles différentes */
+}
+
+/* Boutons d'action */
+.expertise-card .btn {
+    background-color: #4eb0c9;
+    color: #ffffff;
+    padding: 10px 22px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+    border: none;
+    display: inline-block;
+    margin-top: auto; /* Pousse le bouton vers le bas */
+}
+
+.expertise-card .btn:hover {
+    background-color: #3b93aa; /* Cyan plus foncé au survol */
+}
+
+/* --- Responsivité --- */
+/* Pour tablettes (2 colonnes) */
+@media (max-width: 1024px) {
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 30px;
+    }
+}
+
+/* Pour mobiles (1 colonne) */
+@media (max-width: 650px) {
+    .expertise-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Section À propos (Split Layout) */
+.about-section {
+    display: flex;
+    flex-wrap: wrap; /* Permet le passage à la ligne sur les petits écrans */
+    width: 100%;
+    background-color: #ffffff;
+}
+
+/* Moitié gauche : Image */
+.about-image {
+    flex: 1 1 50%;
+    min-height: 500px;
+    /* Remplacez par le chemin de la vraie image bleue */
+    background: url('images/a_propos.webp') no-repeat center center;
+    background-size: cover;
+}
+
+/* Moitié droite : Contenu textuel */
+.about-content {
+    flex: 1 1 50%;
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.about-content h2 {
+    color: #4eb0c9; /* Couleur cyan de la charte */
+    font-size: 2.4rem;
+    font-weight: 300;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.about-content p {
+    color: #666666;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    max-width: 600px;
+}
+
+/* Bouton */
+.btn-about {
+    background-color: #4eb0c9;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    border: none;
+    display: inline-block;
+}
+
+.btn-about:hover {
+    background-color: #3b93aa; /* Teinte plus foncée au survol */
+}
+
+/* --- Responsivité --- */
+@media (max-width: 900px) {
+    .about-section {
+        flex-direction: column;
+    }
+    
+    .about-image {
+        width: 100%;
+        min-height: 350px;
+    }
+    
+    .about-content {
+        width: 100%;
+        padding: 50px 8%;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Style de la section "Théorie à la pratique" */
+.theory-practice-section {
+    /* Fond très légèrement gris pour délimiter la section (basé sur l'image) */
+    background-color: #f8f9fa; 
+    padding: 70px 8% 0 8%; /* Pas de padding en bas pour que l'image touche le bord si désiré, ou ajustez */
+    text-align: center; /* Centre le titre et le texte */
+}
+
+.theory-practice-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Titre de la section */
+.theory-practice-section .section-title {
+    color: #4eb0c9; /* Cyan correspondant à la charte */
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* Paragraphe descriptif */
+.theory-practice-section .section-description {
+    color: #666666;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 0 auto 50px auto; /* Centre le paragraphe avec margin auto à gauche/droite */
+}
+
+/* Conteneur de l'image pour gérer sa largeur */
+.image-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Style de l'image */
+.image-container img {
+    width: 100%;
+    height: auto; /* Conserve les proportions */
+    display: block; /* Retire l'espace vide sous l'image */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Ajoute une légère ombre pour détacher l'image du fond */
+}
+
+/* --- Responsivité --- */
+@media (max-width: 768px) {
+    .theory-practice-section {
+        padding: 50px 5% 0 5%;
+    }
+    
+    .theory-practice-section .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .theory-practice-section .section-description {
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+    }
+}
+
+/* Style de la section avec fond gris clair */
+.qualities-section {
+    background-color: #f2f3f5; /* Gris très clair correspondant à l'image */
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Grille pour les 3 cartes */
+.qualities-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Style individuel des cartes blanches */
+.quality-card {
+    background-color: #ffffff;
+    padding: 50px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Conteneur du cercle cyan avec les guillemets */
+.icon-container {
+    background-color: #4eb0c9; /* Cyan de la charte */
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Taille de l'icône SVG à l'intérieur du cercle */
+.icon-container svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* Texte de la citation */
+.quality-text {
+    color: #666666;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    flex-grow: 1; /* Aligne les titres du bas même si les textes n'ont pas la même longueur */
+}
+
+/* Titre/Compétence en bas de carte */
+.quality-title {
+    color: #555555;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* --- Responsivité --- */
+/* Pour tablettes (passage à 2 colonnes, la dernière carte prend toute la largeur) */
+@media (max-width: 992px) {
+    .qualities-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .quality-card:last-child {
+        grid-column: 1 / -1; /* Étend la 3ème carte sur toute la largeur de la grille */
+    }
+}
+
+/* Pour mobiles (1 colonne) */
+@media (max-width: 650px) {
+    .qualities-section {
+        padding: 50px 5%;
+    }
+    
+    .qualities-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .quality-card:last-child {
+        grid-column: auto; 
+    }
+}
+
+/* Style de la section d'appel à l'action */
+.cta-section {
+    background-color: #55b5c9; /* Cyan correspondant à l'image */
+    padding: 80px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+/* Conteneur avec une largeur réduite pour forcer le retour à la ligne */
+.cta-container {
+    max-width: 750px; /* Largeur plus courte comme demandé */
+    width: 100%;
+}
+
+/* Titre de la section */
+.cta-title {
+    color: #ffffff;
+    font-size: 2.6rem;
+    font-weight: 400;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+/* Texte descriptif */
+.cta-text {
+    color: #ffffff;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Bouton d'action (fond blanc) */
+.btn-cta {
+    background-color: #ffffff;
+    color: #666666; /* Texte en gris foncé/neutre */
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: none;
+}
+
+.btn-cta:hover {
+    background-color: #f0f0f0;
+    color: #333333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Responsivité --- */
+@media (max-width: 768px) {
+    .cta-section {
+        padding: 60px 5%;
+    }
+
+    .cta-title {
+        font-size: 2rem;
+    }
+    
+    .cta-title br {
+        display: none; /* Désactive le saut de ligne forcé sur mobile pour un meilleur ajustement */
+    }
+
+    .cta-text {
+        font-size: 0.95rem;
+    }
+}
+
+
+/* Style global de la section contact */
+.contact-section {
+    background-color: #ffffff;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Conteneur principal (Grille à 2 colonnes) */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* --- COLONNE GAUCHE : FORMULAIRE --- */
+.contact-title {
+    color: #4eb0c9; /* Cyan */
+    font-size: 2.2rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    color: #666666;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+/* Champs de saisie */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 2px;
+    font-size: 1rem;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Changement de couleur quand on clique sur le champ */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4eb0c9;
+}
+
+/* Empêche le redimensionnement horizontal de la zone de texte */
+.form-group textarea {
+    resize: vertical; 
+}
+
+/* Bouton d'envoi */
+.btn-submit {
+    background-color: #4eb0c9;
+    color: #ffffff;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    align-self: flex-start; /* Aligne le bouton à gauche */
+    transition: background-color 0.3s ease;
+    border-radius: 2px;
+}
+
+.btn-submit:hover {
+    background-color: #3b93aa;
+}
+
+/* --- COLONNE DROITE : CARTE ET INFO --- */
+.contact-info-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px; /* Pour aligner visuellement avec les champs du formulaire */
+}
+
+.map-container {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.location-title {
+    color: #4eb0c9;
+    font-size: 1.8rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.location-text {
+    color: #666666;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* --- RESPONSIVITÉ --- */
+@media (max-width: 992px) {
+    .contact-container {
+        grid-template-columns: 1fr; /* Passe sur une seule colonne */
+        gap: 50px;
+    }
+    
+    .contact-info-wrapper {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 50px 5%;
+    }
+    
+    .contact-title, .location-title {
+        font-size: 1.8rem;
+    }
+}
